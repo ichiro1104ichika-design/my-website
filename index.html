@@ -6,43 +6,60 @@
          <title> イチロウの筋トレ日記</title> 
 
          <style>
-            .center{
-                text-align: center;
-                font-size: 30pt;
-                color: red;
-                text-shadow:
-                2px 2px 0 white;
-            }
-            .tyuigaki{
-                font-size: 8pt;
-                color: gray;
-                text-shadow:
-                1px 1px 0 white;
-            }
-            .tag{
-                text-align: left;
-                font-size: 13pt;
-                text-shadow:
-                1px 1px 0 white;
-            }
-            body {
-                background-image: url("gazou1.png");
-                background-size: cover;
-                background-position: center;
-                background-repeat: no-repeat;
-                height: 100vh;
-                margin: 0;
-            }
-            .honbun{
-                font-size: 15pt;
-                color: gray;
-                text-shadow:
-                1px 1px 0 white;
-            }
-            /* パソコン */
+          /* ページ全体 */
+body {
+    background-image: url("gazou1.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+    min-height: 100dvh;
+    margin: 0;
+}
+
+/* 全体の横幅 */
 .container {
     width: 80%;
+    max-width: 1200px;
     margin: auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* タイトル */
+.center {
+    text-align: center;
+    font-size: clamp(24px, 5vw, 40px);
+    color: red;
+    text-shadow: 2px 2px 0 white;
+}
+
+/* 本文 */
+.honbun {
+    font-size: clamp(16px, 2vw, 20px);
+    color: gray;
+    text-shadow: 1px 1px 0 white;
+}
+
+/* 注意書き */
+.tyuigaki {
+    font-size: clamp(12px, 1.5vw, 14px);
+    color: gray;
+    text-shadow: 1px 1px 0 white;
+}
+
+/* リンク */
+.tag {
+    text-align: left;
+    font-size: clamp(14px, 2vw, 18px);
+    text-shadow: 1px 1px 0 white;
+}
+
+/* 画像 */
+img {
+    max-width: 100%;
+    height: auto;
 }
 
 /* タブレット */
@@ -56,18 +73,9 @@
 @media screen and (max-width: 600px) {
     .container {
         width: 95%;
-    }
-
-    h1 {
-        font-size: 24px;
-    }
-
-    img {
-        max-width: 100%;
-        height: auto;
+        padding: 10px;
     }
 }
-
          </style>   
            </head>
              <body> 
