@@ -14,6 +14,35 @@
             height: 100vh;
             margin: 0;
         }
+        /* パソコン */
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+/* タブレット */
+@media screen and (max-width: 1024px) {
+    .container {
+        width: 90%;
+    }
+}
+
+/* スマホ */
+@media screen and (max-width: 600px) {
+    .container {
+        width: 95%;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
     </style>
 </head>
 <body>
